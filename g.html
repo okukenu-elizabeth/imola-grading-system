@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grading System</title>
+  <link rel="stylesheet" href="g.css">
+</head>
+<body>
+    <div class="header-card">
+    <h1>IMOLA SENIOR SECONDARY SCHOOL</h1>
+    <p class="Study">Student Grading System</p>
+    </div>
+
+    <form id="gradingForm"> 
+       <!--This single parent wrapper holds everything together -->
+       <div class="card-container">
+
+        <div class="my-container">
+        <p class="student-information">Student Information</p>
+        </div>
+
+        <div class="student">
+        <label for="name">Student Name</label>
+        <input type="text" id="name" placeholder="e.g., Adesewa Elizabeth" required>
+        </div>
+
+        <div class="admission">
+        <label for="admission">Admission Number</label>
+        <input type="text" id="admission" placeholder="e.g., OOHS/2026/001" required>
+        </div>
+
+       <div class="class">
+        <label for="class">Class</label>
+        <select id="class" required>
+            <option value="" class="class-placeholder" disabled selected hidden>Choose Class</option> 
+            <option>SSS1</option>
+            <option>SSS2</option>
+            <option>SSS3</option>
+        </select>
+       </div>
+       <div class="department">
+         <label for="department">Department</label>
+         <select id="department" required>
+           <option value="" disabled selected>Select department</option>
+           <option value="Science">Science</option>
+           <option value="Arts">Arts</option>
+           <option value="Commercial">Commercial</option>
+         </select>
+       </div>
+       <div class="term">
+         <label for="term">Term</label>
+         <select id="term" required>
+           <option value="" disabled selected>Select Term</option>
+         <option>First term</option>
+         <option>Second term</option>
+         <option>Third term</option>
+         </select>
+       </div>
+       <div class="session">
+         <label For="session">Academic Session</label>
+         <input type="text" id="session" placeholder="2025/2026" required>
+       </div>
+       
+       </div>
+     
+    
+    <section class="grading">
+
+        <div class="performance">
+        <p class="entry">Subject Performance entry</p>
+        </div>
+        <table class="grading-table">
+
+            <thead class="subheading">
+                <tr>
+                    <th class="col-subject">Subject</th>
+                    <th class="col-rest">C.A,<br><small>Score(Max 40)</small></th>
+                    <th class="col-rest">Exam Score<br><small>(Max 60)</small></th>
+                    <th class="col-rest">Total Score</th>
+                    <th class="col-rest">Grade</th>
+                </tr>
+            </thead>
+
+            <!-- 2. THE DATA CELLS (Exactly 5 columns matching the headers) -->  
+            <tbody id="subjectTable">
+                
+            </tbody>
+        </table>
+    </section>
+
+    <!-- The closing form tag -->
+    <button  type="submit" class="submit-button">Compute Result</button>
+    </form>
+    <div id="reportSheet"></div>
+
+    <!-- Links for separate javasript file -->
+     <script src="g.js"></script>
+    
+</body>
+</html>
